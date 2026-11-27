@@ -1,27 +1,27 @@
 class Cairn < Formula
   desc "Personal objective and task manager: a command line, an MCP server and a board"
   homepage "https://github.com/vonglasow/cairn"
-  version "0.15.0"
+  version "0.15.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/vonglasow/cairn/releases/download/v0.15.0/cairn-v0.15.0-darwin-arm64.tar.gz"
-      sha256 "9e9b861cee335f0f08ec32f2d050ca65de76cdbdae35381937a237c6fe31c656"
+      url "https://github.com/vonglasow/cairn/releases/download/v0.15.1/cairn-v0.15.1-darwin-arm64.tar.gz"
+      sha256 "be05d46eb9fc57d5d1ada08d516fbf7d41767ffd37492b39b50345354009a051"
     end
     on_intel do
-      url "https://github.com/vonglasow/cairn/releases/download/v0.15.0/cairn-v0.15.0-darwin-amd64.tar.gz"
-      sha256 "9ff095daecdef088964c4ddc7719c15821eacf5377d76114b528b654746edc8d"
+      url "https://github.com/vonglasow/cairn/releases/download/v0.15.1/cairn-v0.15.1-darwin-amd64.tar.gz"
+      sha256 "944e7822d23080410f36f7ab1ef0b5f005a6fa3c4b2a0777c4bcd211c3944e48"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vonglasow/cairn/releases/download/v0.15.0/cairn-v0.15.0-linux-arm64.tar.gz"
-      sha256 "1f741b90d7558e91bb921e6b08b69d5bc7735c099a7ea9c6a720162b56fbaa69"
+      url "https://github.com/vonglasow/cairn/releases/download/v0.15.1/cairn-v0.15.1-linux-arm64.tar.gz"
+      sha256 "db4e829e8b8e60025bd024dc014ff35639812182cf22301b30525b6a85d9290b"
     end
     on_intel do
-      url "https://github.com/vonglasow/cairn/releases/download/v0.15.0/cairn-v0.15.0-linux-amd64.tar.gz"
-      sha256 "90e5cbdcf6d1ecc5930f200e5cdfff8c9321b2224923e0ee8b62c5b230adc660"
+      url "https://github.com/vonglasow/cairn/releases/download/v0.15.1/cairn-v0.15.1-linux-amd64.tar.gz"
+      sha256 "a555a7dff5ff8cd387f7e3732163ad131a9685ba227f8082f6f57d5e1b45549e"
     end
   end
 
@@ -40,6 +40,6 @@ class Cairn < Formula
   end
 
   test do
-    assert_match "0.15.0", shell_output("#{bin}/cairn --version")
+    assert_match "0.15.1", shell_output("#{bin}/cairn --version")
   end
 end
